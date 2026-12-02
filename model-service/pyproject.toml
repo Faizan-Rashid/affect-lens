@@ -1,0 +1,12 @@
+[project]
+name = "model-service"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "timm>=1.0.31",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
